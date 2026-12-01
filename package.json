@@ -1,0 +1,19 @@
+{
+  "name": "pi-tmux-keys",
+  "version": "1.0.0",
+  "description": "tmux cheatsheet overlay for the pi coding agent: your live tmux key bindings, toggled with Alt+/",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./extensions/tmux-keys/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
